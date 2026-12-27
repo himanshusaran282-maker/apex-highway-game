@@ -1,0 +1,14 @@
+{
+  "background_color": "#ffffff",
+  "dir": "ltr",
+  "display": "fullscreen",
+  "name": "APEX HIGHWAY: NITRO 3D",
+  "orientation": "landscape",
+  "scope": "/apex-highway-game/",
+  "short_name": "Apex Highway",
+  "start_url": "/apex-highway-game/",
+  "theme_color": "#ffffff",
+  "description": "mein 3D car racing web game with nitro and highway traffic",
+  "id": "apex-highway-game",
+  "lang": "en"
+}
